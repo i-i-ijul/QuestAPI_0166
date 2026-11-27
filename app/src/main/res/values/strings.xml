@@ -19,4 +19,5 @@
     <string name="gagal">Gagal Loading</string>
     <string name="loading">Nungguin ya...</string>
     <string name="attention">Perhatian</string>
+    <string name="tanya">Yakin mau ngehapus ini emang?</string>
 </resources>
