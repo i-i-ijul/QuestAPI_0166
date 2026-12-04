@@ -15,4 +15,9 @@ interface AppContainer {
 }
 
 class ContainerDataSiswa : AppContainer {
+    private val baseUrl = "http://10.0.2.2/umyTI/"
+    private val json = Json {
+        ignoreUnknownKeys = true
+        coerceInputValues = true
+        isLenient = true
     }
