@@ -21,3 +21,7 @@ class ContainerDataSiswa : AppContainer {
         coerceInputValues = true
         isLenient = true
     }
+
+    private val loggingInterceptor = HttpLoggingInterceptor().apply {
+        level = HttpLoggingInterceptor.Level.BODY
+    }
