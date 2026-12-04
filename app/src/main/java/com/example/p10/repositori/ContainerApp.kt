@@ -14,3 +14,5 @@ interface AppContainer {
     val repositoryDataSiswa: RepositoryDataSiswa
 }
 
+class ContainerDataSiswa : AppContainer {
+    }
