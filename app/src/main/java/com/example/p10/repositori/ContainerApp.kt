@@ -47,3 +47,12 @@ class ContainerDataSiswa : AppContainer {
         JaringanRepositoryDataSiswa(retrofitService)
     }
 }
+
+class AplikasiDataSiswa : Application() {
+    lateinit var container: AppContainer
+
+    override fun onCreate() {
+        super.onCreate()
+        container = ContainerDataSiswa()
+    }
+}
