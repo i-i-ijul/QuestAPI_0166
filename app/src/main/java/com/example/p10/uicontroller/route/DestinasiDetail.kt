@@ -3,4 +3,5 @@ package com.example.p10.uicontroller.route
 import com.example.p10.R
 
 object DestinasiDetail: DestinasiNavigasi {
+    override val route = "detail_siswa"
 }
