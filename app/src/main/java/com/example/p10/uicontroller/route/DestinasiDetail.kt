@@ -1,4 +1,6 @@
 package com.example.p10.uicontroller.route
 
-object DestinasiDetail {
+import com.example.p10.R
+
+object DestinasiDetail: DestinasiNavigasi {
 }
